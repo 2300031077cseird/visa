@@ -1,0 +1,18 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Australia flag">
+  <rect width="640" height="400" fill="#012169"/>
+  <rect width="290" height="200" fill="#012169"/>
+  <path d="M0 0l290 200M290 0L0 200" stroke="#fff" stroke-width="40"/>
+  <path d="M0 0l290 200M290 0L0 200" stroke="#c8102e" stroke-width="20"/>
+  <rect x="120" width="50" height="200" fill="#fff"/>
+  <rect y="75" width="290" height="50" fill="#fff"/>
+  <rect x="130" width="30" height="200" fill="#c8102e"/>
+  <rect y="85" width="290" height="30" fill="#c8102e"/>
+  <g fill="#fff">
+    <circle cx="460" cy="120" r="14"/>
+    <circle cx="530" cy="170" r="12"/>
+    <circle cx="450" cy="240" r="16"/>
+    <circle cx="550" cy="270" r="10"/>
+    <circle cx="500" cy="320" r="14"/>
+  </g>
+</svg>
+

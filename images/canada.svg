@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Canada flag">
+  <rect width="640" height="400" fill="#fff"/>
+  <rect width="128" height="400" x="0" fill="#d80621"/>
+  <rect width="128" height="400" x="512" fill="#d80621"/>
+  <path d="M320 86l20 58h46l-37 27 14 44-43-25-43 25 14-44-37-27h46z" fill="#d80621"/>
+  <rect x="312" y="208" width="16" height="56" fill="#d80621"/>
+</svg>
+

@@ -1,0 +1,235 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact GlobalGate Visa Consultancy for visa guidance, eligibility assessment, and personalized immigration support.">
+  <meta name="keywords" content="contact visa consultant, immigration office, visa help whatsapp">
+  <title>Contact Us | GlobalGate Visa Consultancy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <img src="images/logo-mark.svg" alt="GlobalGate Visa logo">
+        <span>GlobalGate Visa</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="siteNav">
+        <ul>
+          <li><a class="nav-link" data-page="home" href="index.html">Home</a></li>
+          <li><a class="nav-link" data-page="about" href="about.html">About</a></li>
+          <li><a class="nav-link" data-page="services" href="services.html">Services</a></li>
+          <li><a class="nav-link" data-page="countries" href="countries.html">Countries</a></li>
+          <li><a class="nav-link" data-page="contact" href="contact.html">Contact</a></li>
+        </ul>
+        
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contactForm" class="btn btn-secondary">Book Consultation</a>
+        <a href="#contactForm" class="btn btn-primary">Apply Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Banner -->
+    <section class="inner-banner">
+      <div class="container reveal">
+        <h1>Contact Our Visa Experts</h1>
+        <p class="breadcrumb">Home / Contact</p>
+      </div>
+    </section>
+
+    <!-- Contact Info -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Let’s Discuss Your Visa Plan</h2>
+          <p>Reach us by phone, email, office visit, or send your details through the form below.</p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="contact-box reveal">
+            <span class="icon-badge"><i class="fa-solid fa-location-dot"></i></span>
+            <h3>Office Address</h3>
+            <p>402 Skyline Tower, Connaught Place, New Delhi - 110001</p>
+          </article>
+          <article class="contact-box reveal delay-1">
+            <span class="icon-badge"><i class="fa-solid fa-phone"></i></span>
+            <h3>Phone Number</h3>
+            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+          </article>
+          <article class="contact-box reveal delay-2">
+            <span class="icon-badge"><i class="fa-solid fa-envelope"></i></span>
+            <h3>Email Address</h3>
+            <p><a href="mailto:support@globalgatevisa.com">support@globalgatevisa.com</a></p>
+          </article>
+          <article class="contact-box reveal delay-3">
+            <span class="icon-badge"><i class="fa-brands fa-whatsapp"></i></span>
+            <h3>WhatsApp</h3>
+            <p><a href="https://wa.me/919876543210" target="_blank" rel="noopener">Chat Instantly</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form & Map -->
+    <section class="section">
+      <div class="container grid grid-2">
+        <article class="card reveal">
+          <h3>Send Us Your Details</h3>
+          <p class="muted">Our advisors will review your profile and contact you within one business day.</p>
+
+          <form id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name">
+              <div class="error-text" id="nameError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email">
+              <div class="error-text" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+              <div class="error-text" id="phoneError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="service">Visa Service</label>
+              <select id="service" name="service">
+                <option value="">Select a service</option>
+                <option value="tourist">Tourist Visa</option>
+                <option value="student">Student Visa</option>
+                <option value="work">Work Visa</option>
+                <option value="pr">PR / Immigration</option>
+                <option value="business">Business Visa</option>
+              </select>
+              <div class="error-text" id="serviceError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message</label>
+              <textarea id="message" name="message" placeholder="Tell us about your plan and timeline"></textarea>
+              <div class="error-text" id="messageError"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Inquiry</button>
+            <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
+          </form>
+        </article>
+
+        <article class="reveal delay-1">
+          <div class="map-wrap card">
+            <h3 style="margin-bottom: 0.9rem;">Visit Our Office</h3>
+            <iframe src="https://www.google.com/maps?q=Connaught+Place+New+Delhi&output=embed" loading="lazy" allowfullscreen title="GlobalGate office map"></iframe>
+            <p class="spaced muted"><strong>Office Hours:</strong> Monday to Saturday, 9:00 AM to 7:00 PM</p>
+          </div>
+
+          <div class="card spaced">
+            <h3>Quick Help Desk</h3>
+            <p>Need immediate help? Call us or drop a WhatsApp message for priority callback support.</p>
+            <a class="btn btn-outline spaced" href="https://wa.me/919876543210" target="_blank" rel="noopener">WhatsApp Support</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading reveal">
+          <h2>Contact FAQ</h2>
+          <p>Everything you may want to know before reaching out.</p>
+        </div>
+
+        <div class="reveal">
+          <article class="faq-item">
+            <button class="faq-question" type="button">Do I need an appointment before visiting? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Walk-ins are welcome, but appointments are recommended for faster and dedicated consultation.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">Is the initial consultation free? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>Yes, we offer a short initial profile assessment to understand your goals and suggest the best route.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">How soon can I start my visa process? <i class="fa-solid fa-chevron-down"></i></button>
+            <div class="faq-answer"><p>You can start immediately after consultation and checklist finalization. Early preparation improves approval chances.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <img src="images/logo-mark.svg" alt="GlobalGate Visa logo">
+            <span>GlobalGate Visa</span>
+          </a>
+          <p class="spaced">Professional immigration consultancy focused on transparent guidance, ethical practices, and strong visa outcomes.</p>
+          <div class="socials">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Visa Services</a>
+          <a href="countries.html">Countries</a>
+          <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+          <h3>Contact Info</h3>
+          <p><i class="fa-solid fa-location-dot"></i> 402 Skyline Tower, Connaught Place, New Delhi</p>
+          <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+          <p><i class="fa-solid fa-envelope"></i> support@globalgatevisa.com</p>
+          <p><i class="fa-solid fa-clock"></i> Mon - Sat: 9:00 AM to 7:00 PM</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span class="current-year"></span> GlobalGate Visa Consultancy. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Buttons -->
+  <a class="whatsapp-float" href="https://wa.me/919876543210" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</body>
+</html>
+
+
